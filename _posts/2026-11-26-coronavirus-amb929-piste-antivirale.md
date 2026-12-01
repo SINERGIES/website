@@ -14,7 +14,7 @@ La dynamique moléculaire permet de simuler les mouvements des protéines. Le do
 
 Pour se multiplier, le SARS-CoV-2 dépend de protéines qui participent à son fonctionnement à l’intérieur des cellules. L’étude s’intéresse à deux d’entre elles : nsp3, et plus précisément son domaine Mac1, ainsi que nsp5, également appelée protéase principale. L’objectif : trouver de petites molécules susceptibles de se loger dans leurs cavités et de perturber le cycle viral.
 
-En plein cœur de la pandémie, lors des confinements massifs, les chercheurs ont passé au crible informatique **205 034 composés** d’une sélection de la base ZINC15. Ils ont aussi simulé les mouvements des protéines dans un environnement aqueux proche des conditions physiologiques. Cette étape révèle des cavités qui ne sont pas toujours visibles dans les structures cristallines statiques : une protéine est une structure mobile, et cette mobilité compte dans la recherche de candidats médicaments.
+Les chercheurs ont passé au crible informatique **205 034 composés** d’une sélection de la base ZINC15. Ils ont aussi simulé les mouvements des protéines dans un environnement aqueux proche des conditions physiologiques. Cette étape révèle des cavités qui ne sont pas toujours visibles dans les structures cristallines statiques : une protéine est une structure mobile, et cette mobilité compte dans la recherche de candidats médicaments.
 
 <figure style="margin:2rem 0">
   <img src="{{ '/assets/img/news/coronavirus-nsp3-nsp5-figure1.jpg' | relative_url }}" alt="Figure scientifique présentant les structures de nsp3 et nsp5 et les cavités prédites dans leurs états cristallin et en solution." style="display:block;width:100%;max-width:100%;height:auto" loading="lazy">
@@ -31,7 +31,7 @@ Amb929 apparaît comme la piste la plus intéressante. Son activité a ensuite �
 
 ## Une piste de recherche, pas encore un traitement
 
-> « En combinant dynamique moléculaire et docking, nous avons identifié deux molécules candidates dont l’activité contre le SARS-CoV-2 a ensuite été évaluée expérimentalement. Ces résultats illustrent l’intérêt de faire dialoguer simulation et virologie pour explorer de nouvelles pistes antivirales. »
+> « En plein cœur de la pandémie, lors des confinements massifs, les chercheurs ont passé au crible informatique plus de 205 000 composés. En combinant dynamique moléculaire et docking, nous avons identifié deux molécules candidates dont l’activité contre le SARS-CoV-2 a ensuite été évaluée expérimentalement. Ces résultats illustrent l’intérêt de faire dialoguer simulation et virologie pour explorer de nouvelles pistes antivirales. »
 >
 > — Fabien Picaud
 
