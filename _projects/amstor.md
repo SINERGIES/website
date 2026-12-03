@@ -21,7 +21,3 @@ Les travaux exploreront le potentiel de ces matériaux pour combiner une capacit
 Coordination : laboratoire SINERGIES — Guillaume Herlem. Budget annoncé : 530 k€. Calendrier prévisionnel : juillet 2025 – janvier 2029, soit 42 mois. Réunion de lancement : juillet 2025.
 
 Objectifs de recherche : une capacité gravimétrique supérieure à 10 % en masse et des températures de désorption inférieures à 150 °C. Ces valeurs sont des objectifs du projet, et non des performances déjà démontrées.
-
-Références de propriété industrielle communiquées par Guillaume Herlem :
-– G. Herlem, EP4448596, 23 octobre 2024, « MATERIAL FUNCTIONALIZED BY AN ALIPHATIC POLYAMINE ».
-– G. Herlem, FR3130277, 16 juin 2023, « MATERIAU FONCTIONNALISE PAR UNE POLYAMINE ALIPHATIQUE ».
