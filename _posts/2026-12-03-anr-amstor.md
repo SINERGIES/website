@@ -1,12 +1,12 @@
 ---
 layout: post
-title: "SINERGIES partenaire du projet ANR AMSTOR"
+title: "SINERGIES coordinatrice de l’ANR AMSTOR"
 date: 2026-12-03
 category: actualites
-excerpt: "AMSTOR associe SINERGIES, l’Institut Européen des Membranes et Carbon Waters pour explorer le stockage de l’hydrogène sur des nanomatériaux fonctionnalisés."
+excerpt: "SINERGIES pilote AMSTOR avec l’Institut Européen des Membranes et Carbon Waters pour explorer le stockage de l’hydrogène sur des nanomatériaux fonctionnalisés."
 ---
 
-Comment adapter la surface de nanomatériaux pour y stocker de l’hydrogène ? Le projet ANR PRCE AMSTOR explore des nanofeuillets de nitrure de bore aminés, conçus pour favoriser le stockage par physisorption.
+SINERGIES coordonne le projet ANR PRCE AMSTOR, sous la responsabilité de Guillaume Herlem. Avec l’Institut Européen des Membranes et Carbon Waters, le laboratoire explore des nanofeuillets de nitrure de bore aminés, conçus pour favoriser le stockage par physisorption.
 
 Prévu sur 42 mois, il réunit SINERGIES, l’Institut Européen des Membranes à Montpellier et Carbon Waters à Pessac. Guillaume Herlem et Fabien Picaud participent à cette collaboration au sein du laboratoire.
 
