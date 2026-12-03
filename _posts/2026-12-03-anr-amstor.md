@@ -10,6 +10,6 @@ SINERGIES coordonne le projet ANR PRCE AMSTOR, sous la responsabilité de Guilla
 
 Prévu sur 42 mois, il réunit SINERGIES, l’Institut Européen des Membranes à Montpellier et Carbon Waters à Pessac. Guillaume Herlem et Fabien Picaud participent à cette collaboration au sein du laboratoire.
 
-[Découvrir le projet AMSTOR](/projets/amstor/)
-
 <figure><div style="position:relative;width:min(100%,669px);aspect-ratio:669/310;overflow:hidden"><img src="/assets/img/news/amstor-illustration.png" alt="Illustration du stockage de l’hydrogène : structure moléculaire et poudre" style="position:absolute;top:0;left:0;width:310%;max-width:none;height:auto"></div><figcaption>Illustration fournie par Guillaume Herlem pour le projet AMSTOR.</figcaption></figure>
+
+<p><a class="button" href="{{ '/projets/amstor/' | relative_url }}">Découvrir le projet AMSTOR</a></p>
