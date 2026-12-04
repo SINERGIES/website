@@ -9,8 +9,10 @@ permalink: /en/members/
 <section class="page-content directory-page">
   <nav class="subpage-nav" aria-label="Directory sections"><a href="#members">Current members</a><a href="#alumni">Alumni</a></nav>
   <div class="directory-list" id="members">
-    {% assign people = site.people | sort: "title" %}
-    {% for member in people %}
+    {% include people-surname-order.html %}
+    {% for person_key in surname_order %}
+      {% assign person_slug = person_key | split: "::" | last %}
+      {% assign member = site.people | where: "slug", person_slug | first %}
       {% unless member.current == false %}
       {% assign role_en = site.data.profile_translations.roles[member.role] | default: member.role %}
       {% assign team_en = site.data.profile_translations.teams[member.team] | default: member.team %}

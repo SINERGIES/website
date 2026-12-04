@@ -19,8 +19,10 @@ permalink: /annuaire/
     <h2>Membres</h2>
   </div>
   <div class="directory-list">
-    {% assign people = site.people | sort: "title" %}
-    {% for member in people %}
+    {% include people-surname-order.html %}
+    {% for person_key in surname_order %}
+      {% assign person_slug = person_key | split: "::" | last %}
+      {% assign member = site.people | where: "slug", person_slug | first %}
       {% unless member.current == false %}
       <article id="{{ member.title | slugify: 'latin' }}">
         <h2><a href="{{ member.url | relative_url }}">{{ member.title }}</a></h2>

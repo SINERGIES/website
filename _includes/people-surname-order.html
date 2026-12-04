@@ -1,0 +1,11 @@
+{%- capture surname_keys -%}
+{%- for person in site.people -%}
+{%- assign name_parts = person.title | split: " " -%}
+{%- assign family_name = name_parts | shift | join: " " -%}
+{%- if person.slug == "marie-gabrielle-courtes" -%}{%- assign family_name = "Courtes" -%}{%- endif -%}
+{%- if person.slug == "laris-kokou-edjinedja" -%}{%- assign family_name = "Edjinedja" -%}{%- endif -%}
+{%- assign family_name = person.surname | default: family_name -%}
+{{- family_name | slugify: "latin" -}}--{{- person.title | slugify: "latin" -}}::{{- person.slug -}}||
+{%- endfor -%}
+{%- endcapture -%}
+{%- assign surname_order = surname_keys | split: "||" | sort -%}
