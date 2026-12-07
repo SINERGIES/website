@@ -45,8 +45,8 @@ Cette actualité, proposée par l’équipe 2, met en lumière une étude associ
 
 ## La publication
 
-Mathilde Galais, Guillaume Herlem, Sandy Haidar Ahmad, Antoine Dutilleul et collaborateurs. **Highly potent antiviral drug candidates targeting SARS-CoV-2 nsp3 and nsp5.** *Biomedicine & Pharmacotherapy*, volume 202, article 119753, 2026. Mise en ligne le **4 août 2026**.
+Galais et collaborateurs. *Highly potent antiviral drug candidates targeting SARS-CoV-2 nsp3 and nsp5.* Biomedicine & Pharmacotherapy, 202, 119753 (2026).
 
-[Lire la publication en accès ouvert](https://doi.org/10.1016/j.biopha.2026.119753)
+[Lire la publication](https://doi.org/10.1016/j.biopha.2026.119753)
 
 *Actualité rédigée à partir de la publication scientifique. Les résultats présentés concernent des modèles expérimentaux et ne constituent pas une recommandation thérapeutique.*

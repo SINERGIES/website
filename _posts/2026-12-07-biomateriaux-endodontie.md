@@ -41,8 +41,8 @@ Les auteurs soulignent également certaines précautions d’interprétation : l
   <figcaption><strong>Analyser le comportement de deux matériaux utilisés en endodontie.</strong> L’appareil de spectroscopie infrarouge et les spectres obtenus permettent de suivre leur évolution au cours de quatre semaines d’immersion. Les graphiques utilisent des échelles différentes : la hauteur des pics ne peut donc pas être comparée directement.<br><small>Crédit : Mariangela Cernera, Dina Abdellatif, Davide Mancino, Hadrien Herlem, Guillaume Herlem, Parisa Soltani, Gianrico Spagnuolo et Alfredo Iandolo. <em>Clinical Oral Investigations</em>, 30, 623 (2026), figure 1. © The Author(s), under exclusive licence to Springer-Verlag GmbH Germany, part of Springer Nature. <a href="https://doi.org/10.1007/s00784-026-07294-9">Source : publication originale</a>.</small></figcaption>
 </figure>
 
-## Lire la publication
+## La publication
 
-Mariangela Cernera, Dina Abdellatif, Davide Mancino, Hadrien Herlem, Guillaume Herlem, Parisa Soltani, Gianrico Spagnuolo et Alfredo Iandolo. *Multimodal evaluation of bioactivity, physicochemical stability, and three-dimensional sealing performance of two calcium silicate-based endodontic bioceramics.* Clinical Oral Investigations, 30, 623 (2026).
+Cernera et collaborateurs. *Multimodal evaluation of bioactivity, physicochemical stability, and three-dimensional sealing performance of two calcium silicate-based endodontic bioceramics.* Clinical Oral Investigations, 30, 623 (2026).
 
-<p><a class="button" href="https://doi.org/10.1007/s00784-026-07294-9">Lire l’article scientifique</a></p>
+[Lire la publication](https://doi.org/10.1007/s00784-026-07294-9)
