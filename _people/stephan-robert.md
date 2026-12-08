@@ -12,7 +12,8 @@ expertise: ["Science des données","machine learning","networking","modélisatio
 expertise_en: ["Data science","Machine learning","Networking","Stochastic modelling"]
 links: [{"label":"Site personnel","url":"https://www.stephan-robert.ch/"},{"label":"LinkedIn","url":"https://www.linkedin.com/in/stephanrobert/"}]
 author_aliases: ["Stephan Robert-Nicoud","Stephan Robert"]
-contact_opt_in: false
+contact_opt_in: true
+contact_email: stephan.o.robert@gmail.com
 projects: ["gesica","sia-remu"]
 current_project_en: "- [GESICA](https://www.stephan-robert.ch/gesica/)\n- [SIA-REMU](https://www.stephan-robert.ch/systeme-dintelligence-artificielle-regulation-medicale-des-urgences-sia-remu/)\n- [ALEA](https://www.stephan-robert.ch/active-learning-and-autoencoders-in-banking-fraud-detection-alea/)\n- [OPERATE](https://www.stephan-robert.ch/research-projects-operate/)\n- [Adaptive tuning of neural networks parameters for time series prediction](https://www.stephan-robert.ch/adaptive-tuning-of-neural-networks-parameters-for-time-series-prediction/)\n- [School of Engineering and Management Scheduling](https://www.stephan-robert.ch/school-of-engineering-and-management-scheduling/)"
 photo: /assets/img/people/stephan-robert.jpg
